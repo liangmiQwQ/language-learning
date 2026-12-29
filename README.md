@@ -47,6 +47,12 @@ node skills/ielts-reading/scripts/learning-store.mjs check --file /path/to/mater
 node skills/ielts-reading/scripts/learning-store.mjs record --file /path/to/event.json
 ```
 
+## English shadowing
+
+The [agent guide for spoken English reviews](docs/english-shadowing.md) covers listening to a reference and learner takes, choosing a few specific corrections, and cutting a short audio comparison. It also explains how to compare a new recording with a previous attempt.
+
+Keep sessions in `$LANGUAGE_LEARNING_HOME/english-shadowing/default/sessions/`. The learning home defaults to `~/.local/share/language-learning`. The guide works independently of the Japanese and IELTS record tools.
+
 ## Development
 
 Node.js 22+; no runtime packages are required for either record tool.
