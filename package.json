@@ -1,6 +1,6 @@
 {
   "name": "language-learning",
-  "description": "Japanese and IELTS reading skills with printable materials, private progress records, and passage deduplication.",
+  "description": "Japanese, IELTS reading and English shadowing skills with private progress records.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/liangmiQwQ/language-learning.git"

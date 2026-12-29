@@ -1,19 +1,21 @@
 # Language learning
 
-Reusable agent skills for Japanese study and IELTS Academic Reading, with printable materials, private progress records and reading passage deduplication.
+Reusable agent skills for Japanese study, IELTS Academic Reading and English shadowing.
 
 | Skill | Workflow |
 | --- | --- |
 | [japanese-learning](skills/japanese-learning/SKILL.md) | Plan lessons, create printable workbooks, connect spoken expressions to writing, and review submitted exercises. |
 | [ielts-reading](skills/ielts-reading/SKILL.md) | Continue reading practice, produce printable passage sessions, review answers, and avoid repeating previously generated passages. |
+| [english-shadowing](skills/english-shadowing/SKILL.md) | Compare speech recordings, prioritize sentence flow and coach a retake. |
 
-Both skills retain learning evidence across sessions. Generated materials, self-reported progress and assessed answers remain distinct.
+Learning records stay private across sessions. Generated materials, self-reported progress and assessed work remain distinct.
 
 ## Install
 
 ```sh
 npx skills add liangmiQwQ/language-learning --skill japanese-learning
 npx skills add liangmiQwQ/language-learning --skill ielts-reading
+npx skills add liangmiQwQ/language-learning --skill english-shadowing
 ```
 
 The collection at [liangmiQwQ/skills](https://github.com/liangmiQwQ/skills) can also distribute these skills. This repository is its source of truth; edit the skill here rather than editing a generated collection copy.
@@ -49,9 +51,9 @@ node skills/ielts-reading/scripts/learning-store.mjs record --file /path/to/even
 
 ## English shadowing
 
-The [agent guide for spoken English reviews](docs/english-shadowing.md) covers listening to a reference and learner takes, choosing a few specific corrections, and cutting a short audio comparison. It also explains how to compare a new recording with a previous attempt.
+Use `$english-shadowing` to compare a reference with your recordings. The skill prioritizes rhythm, stress, intonation, linking and continuity. It ranks corrections from P0 to P4, calls out strong lines and suggests what to listen for on the next take.
 
-Keep sessions in `$LANGUAGE_LEARNING_HOME/english-shadowing/default/sessions/`. The learning home defaults to `~/.local/share/language-learning`. The guide works independently of the Japanese and IELTS record tools.
+The [session guide](skills/english-shadowing/references/sessions.md) explains how to compare retakes under `~/.local/share/language-learning/english-shadowing/default/sessions/` or a custom `LANGUAGE_LEARNING_HOME`. The [media guide](skills/english-shadowing/references/media.md) covers optional review videos and practice players.
 
 ## Development
 

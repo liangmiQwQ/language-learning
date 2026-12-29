@@ -1,0 +1,4 @@
+interface:
+  display_name: "English Shadowing"
+  short_description: "Review English rhythm, stress, intonation and linking"
+  default_prompt: "Use $english-shadowing to compare my recording with the reference, prioritize flow, and give me a short passage to try again."
